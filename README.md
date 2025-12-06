@@ -30,15 +30,19 @@ ubah(nama) → mengubah nilai mahasiswa
 
 ## Diagram Class
 
-![Gambar1](Gambar4.PNG)
+<img width="1024" height="1536" alt="Gambar4" src="https://github.com/user-attachments/assets/b4e34806-83f7-4466-8bb1-9c1d893dda8d" />
+
 
 
 ## Flowchart
 
-![Gambar2](Gambar1.PNG)
+<img width="876" height="1080" alt="Gambar1" src="https://github.com/user-attachments/assets/d03f8462-39f1-44a2-be80-b8845880aad7" />
+
 
 
 ## Tampilan Program
 
-![Gambar3](Gambar2.PNG)
-![Gambar4](Gambar3.PNG)
+<img width="1920" height="1080" alt="Gambar2" src="https://github.com/user-attachments/assets/122243e8-b252-4a97-8b48-11222fd91d88" />
+
+<img width="1920" height="1080" alt="Gambar3" src="https://github.com/user-attachments/assets/2e09f647-106e-4949-a312-3342d9630d0d" />
+
